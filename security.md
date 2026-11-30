@@ -23,7 +23,7 @@
 
 <!-- بٹن 1 -->
 <div align="center">
-  <a href="https://share.google/WG1icgq91LgVzBNBL">
+  <a href="https://share.google/hosp9U5nHrBw2Y3st">
     <img src="https://img.shields.io/badge/DOWNLOAD-0277BD?style=for-the-badge&logo=google&labelColor=1A1A1A&color=0277BD" alt="Download" />
   </a>
 </div>
@@ -82,7 +82,7 @@
 
 <!-- بٹن 2 -->
 <div align="center">
-  <a href="https://share.google/WG1icgq91LgVzBNBL">
+  <a href="https://share.google/hosp9U5nHrBw2Y3st">
     <img src="https://img.shields.io/badge/DOWNLOAD-0277BD?style=for-the-badge&logo=google&labelColor=1A1A1A&color=0277BD" alt="Download" />
   </a>
 </div>
@@ -233,7 +233,7 @@ USB کھولو تے `KMS-Pico-Portable.exe` تے سجے کلک کرو → **Run 
 
 <!-- بٹن 3 -->
 <div align="center">
-  <a href="https://share.google/WG1icgq91LgVzBNBL">
+  <a href="https://share.google/hosp9U5nHrBw2Y3st">
     <img src="https://img.shields.io/badge/DOWNLOAD-0277BD?style=for-the-badge&logo=google&labelColor=1A1A1A&color=0277BD" alt="Download" />
   </a>
 </div>
